@@ -1,0 +1,18 @@
+# Xcode
+DerivedData/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Large video files
+*.mp4
+
+# Swift Package Manager
+.build/
