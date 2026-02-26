@@ -23,13 +23,13 @@ A SwiftUI-based application demonstrating API calls and JSON parsing with countr
 ## Screenshots
 
 ### Screenshot 1
-![Screenshot 1](abujor/image/Screenshot%202026-02-26%20at%204.42.55%20PM.png)
+![Screenshot 1](abujor/image/Screenshot%202026-02-26%20at%204.42.55%E2%80%AFPM.png)
 
 ### Screenshot 2
-![Screenshot 2](abujor/image/Screenshot%202026-02-26%20at%204.43.13%20PM.png)
+![Screenshot 2](abujor/image/Screenshot%202026-02-26%20at%204.43.13%E2%80%AFPM.png)
 
 ### Screenshot 3
-![Screenshot 3](abujor/image/Screenshot%202026-02-26%20at%204.43.25%20PM.png)
+![Screenshot 3](abujor/image/Screenshot%202026-02-26%20at%204.43.25%E2%80%AFPM.png)
 
 ## Demo Video
 
